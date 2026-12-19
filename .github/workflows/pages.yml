@@ -40,7 +40,7 @@ jobs:
           s = s.replace(old, "window.EXPERTCLOUD_STATIC = true; window.EXPERTCLOUD_API = %s;" % json.dumps(os.environ.get("EXPERTCLOUD_API", "").strip()))
           open("_site/cloud/index.html", "w").write(s)
           PY
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
       - id: deployment
